@@ -1,0 +1,21 @@
+[
+  {
+    "id": "00f1a778-d7ed-4c8b-a26d-9844d5c6d421",
+    "userId": "user_001",
+    "content": "My first post!",
+    "media": [],
+    "createdAt": "2026-02-19T04:56:27.659Z",
+    "likes": [
+      "user_002"
+    ],
+    "comments": [
+      {
+        "id": "427530ea-b3fa-493d-ac6b-5db543f17e61",
+        "userId": "user_003",
+        "text": "Nice post!",
+        "createdAt": "2026-02-19T04:58:37.343Z"
+      }
+    ],
+    "shareCount": 1
+  }
+]
